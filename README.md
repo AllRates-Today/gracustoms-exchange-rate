@@ -32,43 +32,43 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-01 by Guyana Revenue Authority — 33 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-12-01 by Guyana Revenue Authority — 33 rates. Updated 2026-12-05.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | GYD | monthly | 56.77 |
-| ARS | GYD | monthly | 0.14 |
-| AUD | GYD | monthly | 146.68 |
+| ARS | GYD | monthly | 0.13 |
+| AUD | GYD | monthly | 137.92 |
 | BBD | GYD | monthly | 104.25 |
-| BRL | GYD | monthly | 38.42 |
+| BRL | GYD | monthly | 37.57 |
 | BSD | GYD | monthly | 208.5 |
-| CAD | GYD | monthly | 149.37 |
-| CHF | GYD | monthly | 253.34 |
-| CNY | GYD | monthly | 31.33 |
-| COP | GYD | monthly | 0.07 |
-| DKK | GYD | monthly | 31.14 |
-| EUR | GYD | monthly | 232.75 |
-| GBP | GYD | monthly | 279.3 |
-| HKD | GYD | monthly | 26.58 |
-| INR | GYD | monthly | 2.2 |
-| JMD | GYD | monthly | 1.31 |
-| JPY | GYD | monthly | 1.32 |
+| CAD | GYD | monthly | 146.16 |
+| CHF | GYD | monthly | 247.45 |
+| CNY | GYD | monthly | 31.34 |
+| COP | GYD | monthly | 0.06 |
+| DKK | GYD | monthly | 30.35 |
+| EUR | GYD | monthly | 226.8 |
+| GBP | GYD | monthly | 271.7 |
+| HKD | GYD | monthly | 26.63 |
+| INR | GYD | monthly | 2.26 |
+| JMD | GYD | monthly | 1.32 |
+| JPY | GYD | monthly | 1.31 |
 | KRW | GYD | monthly | 0.16 |
-| MXN | GYD | monthly | 11.09 |
+| MXN | GYD | monthly | 10.6 |
 | NGN | GYD | monthly | 0.15 |
-| NOK | GYD | monthly | 22.65 |
-| NZD | GYD | monthly | 117.48 |
-| QAR | GYD | monthly | 55.56 |
-| RUB | GYD | monthly | 2.59 |
-| SEK | GYD | monthly | 21.21 |
-| SGD | GYD | monthly | 163.18 |
-| SRD | GYD | monthly | 5.55 |
-| TTD | GYD | monthly | 31.07 |
-| TWD | GYD | monthly | 6.4 |
-| UAH | GYD | monthly | 4.67 |
+| NOK | GYD | monthly | 21.21 |
+| NZD | GYD | monthly | 113.25 |
+| QAR | GYD | monthly | 55.57 |
+| RUB | GYD | monthly | 2.53 |
+| SEK | GYD | monthly | 20.24 |
+| SGD | GYD | monthly | 161.48 |
+| SRD | GYD | monthly | 5.59 |
+| TTD | GYD | monthly | 31.19 |
+| TWD | GYD | monthly | 6.33 |
+| UAH | GYD | monthly | 4.63 |
 | USD | GYD | monthly | 208.5 |
 | XCD | GYD | monthly | 77.22 |
-| ZAR | GYD | monthly | 12.48 |
+| ZAR | GYD | monthly | 11.97 |
 
 </details>
 
